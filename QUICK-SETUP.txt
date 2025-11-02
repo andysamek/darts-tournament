@@ -1,0 +1,27 @@
+=====================================================
+RÝCHLY SETUP - Skopíruj a spusti v PowerShell
+=====================================================
+
+1. Otvor PowerShell na ploche (pravý klik → "Open PowerShell here")
+
+2. Skopíruj a spusti tento celý blok naraz:
+
+mkdir darts-tournament
+cd darts-tournament
+npm create vite@latest . -- --template react-ts
+npm install @supabase/supabase-js lucide-react
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+
+3. Napíš mi "hotovo" a pošlem ti obsah súborov, ktoré potrebuješ zmeniť (cca 15 súborov)
+
+=====================================================
+ALEBO EŠTE RÝCHLEJŠIE:
+=====================================================
+
+Daj mi prístup k svojmu GitHub účtu alebo vytvor prázdne repo na:
+https://github.com/new
+
+A ja tam pushem celý projekt - budeš ho môcť stiahnuť ako ZIP priamo z GitHubu.
+
+=====================================================
